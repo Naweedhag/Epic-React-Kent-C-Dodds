@@ -29,10 +29,10 @@
       //   ),
       // )
 
-      const firstName = "Broski 1";
-      const secondName = "Broski 2";
-      const className = "";
-      const Props = { firstName, secondName };
+      // const firstName = "Broski 1";
+      // const secondName = "Broski 2";
+      // const className = "";
+      // const Props = { firstName, secondName };
 
       //const fullText = `${firstName} and also ${secondName}`;
       // const element = createElement('div',{...props})
@@ -50,12 +50,12 @@
       //     </>
       //   </div>
       // );
-      function Greetings(props) {
-        console.log("KentC s awsome", props);
-        return <h1 className="message">{props}</h1>;
-      }
+      // function Greetings(props) {
+      //   console.log("KentC s awsome", props);
+      //   return <h1 className="message">{props}</h1>;
+      // }
 
-      const element = <div>{Greetings({ props: "nigga" })}</div>;
+      // const element = <div>{Greetings({ props: "nigga" })}</div>;
 
       // createElement(functionn, { prop: "blackbrother" }, "daddy", "daddy2");
 
@@ -77,8 +77,39 @@
       //   </div>
       // );
 
-      console.log(React);
+      const operations = {
+        "+": (left, right) => left + right,
+        "-": (left, right) => left - right,
+        "*": (left, right) => left * right,
+        "/": (left, right) => left / right,
+      };
 
+      function Calculator({ left, operator, right }) {
+        return (
+          <div>
+            <code>
+              {left}
+              {operator} {right} =<output> {result}</output>
+            </code>
+          </div>
+        );
+      }
+
+    const element = (
+      <div>
+        <h1>Calculator</h1>
+
+        <Calculator left={1} operator="*" right={5}/>
+        </div>
+    )
+
+
+
+
+
+
+    
+      console.log(React);
       ReactDOM.createRoot(rootElement).render(element);
     </script>
   </body>
