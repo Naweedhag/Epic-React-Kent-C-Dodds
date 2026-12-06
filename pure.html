@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script src="./vendor/react.development.js"></script>
+    <script src="./vendor/react-dom.development.js"></script>
+    <script src="./vendor/babel.min.js"></script>
+    <script type="text/babel" data-type="module">
+      const rootElement = document.getElementById("root");
+      // root.className = 'parent'
+      // document.body.append(root)
+
+      // Babel converts this JSX to React.createElement calls:
+      // const element = React.createElement(
+      //   'div',
+      //   { className: 'container' },
+      //   'Broski',
+      //   React.createElement('span', null, 'Hello'),
+      //   React.createElement('span', null, 'Friend'),
+      //   React.createElement(
+      //     'ul',
+      //     null,
+      //     React.createElement('li', null, 'List item'),
+      //   ),
+      // )
+
+      const firstName = "Broski 1";
+      const secondName = "Broski 2";
+      const className = "";
+      const Props = { firstName, secondName };
+
+      //const fullText = `${firstName} and also ${secondName}`;
+      // const element = createElement('div',{...props})
+      //const className = "container";
+
+      // const element = (
+      //   <div className={className}>
+      //     <>
+      //       {" "}
+      //       <p> Hello Darkness My Old Friend </p>
+      //       <ul>
+      //         <li>I've Come To</li>
+      //         <li>Talk With You Again</li>
+      //       </ul>
+      //     </>
+      //   </div>
+      // );
+      function Greetings(props) {
+        console.log("KentC s awsome",props)
+        return <h1 className="message">{props}</h1>;
+      }
+
+      const element = (<div>
+        {Greetings({props: 'nigga'})}
+        </div>);
+
+      // createElement(functionn, { prop: "blackbrother" }, "daddy", "daddy2");
+
+      // function brother(props) {
+      //   props.children;
+      //   props.prop;
+      //   return;
+      // }
+
+
+      
+
+
+
+
+
+
+
+      console.log(React);
+
+      ReactDOM.createRoot(rootElement).render(element);
+    </script>
+  </body>
+</html>
