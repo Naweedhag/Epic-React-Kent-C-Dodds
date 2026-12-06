@@ -51,13 +51,11 @@
       //   </div>
       // );
       function Greetings(props) {
-        console.log("KentC s awsome",props)
+        console.log("KentC s awsome", props);
         return <h1 className="message">{props}</h1>;
       }
 
-      const element = (<div>
-        {Greetings({props: 'nigga'})}
-        </div>);
+      const element = <div>{Greetings({ props: "nigga" })}</div>;
 
       // createElement(functionn, { prop: "blackbrother" }, "daddy", "daddy2");
 
@@ -67,14 +65,17 @@
       //   return;
       // }
 
+      // function Message({ props }) {
+      //   return <div className="message">{message} </div>;
+      // }
+      // const component = { message };
 
-      
-
-
-
-
-
-
+      // const element = (
+      //   <div className="container">
+      //     <component.message></component.message>
+      //     <component.message></component.message>
+      //   </div>
+      // );
 
       console.log(React);
 
