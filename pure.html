@@ -42,7 +42,7 @@
       //   <div className={className}>
       //     <>
       //       {" "}
-      //       <p> Hello Darkness My Old Friend </p>
+      //       <p> Hello Da rkness My Old Friend </p>
       //       <ul>
       //         <li>I've Come To</li>
       //         <li>Talk With You Again</li>
@@ -77,6 +77,8 @@
       //   </div>
       // );
 
+
+
       const operations = {
         "+": (left, right) => left + right,
         "-": (left, right) => left - right,
@@ -85,6 +87,7 @@
       };
 
       function Calculator({ left, operator, right }) {
+        const result = operations[operator](left,right)
         return (
           <div>
             <code>
@@ -103,10 +106,13 @@
         </div>
     )
 
-
-
-
-
+function App(){
+  return(
+    <div>
+      <h1>calculator</h1>
+    </div>
+  )
+}
 
     
       console.log(React);
