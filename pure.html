@@ -77,46 +77,45 @@
       //   </div>
       // );
 
+      //       const operations = {
+      //         "+": (left, right) => left + right,
+      //         "-": (left, right) => left - right,
+      //         "*": (left, right) => left * right,
+      //         "/": (left, right) => left / right,
+      //       };
 
+      //       function Calculator({ left, operator, right }) {
+      //         const result = operations[operator](left,right)
+      //         return (
+      //           <div>
+      //             <code>
+      //               {left}
+      //               {operator} {right} =<output> {result}</output>
+      //             </code>
+      //           </div>
+      //         );
+      //       }
 
-      const operations = {
-        "+": (left, right) => left + right,
-        "-": (left, right) => left - right,
-        "*": (left, right) => left * right,
-        "/": (left, right) => left / right,
-      };
+      //     const element = (
+      //       <div>
+      //         <h1>Calculator</h1>
 
-      function Calculator({ left, operator, right }) {
-        const result = operations[operator](left,right)
-        return (
-          <div>
-            <code>
-              {left}
-              {operator} {right} =<output> {result}</output>
-            </code>
-          </div>
-        );
-      }
+      //         <Calculator left={1} operator="*" right={5}/>
+      //         </div>
+      //     )
 
-    const element = (
-      <div>
-        <h1>Calculator</h1>
+      // function App(){
+      //   return(
+      //     <div>
+      //       <h1>calculator</h1>
+      //     </div>
+      //   )
+      // }
 
-        <Calculator left={1} operator="*" right={5}/>
-        </div>
-    )
-
-function App(){
-  return(
-    <div>
-      <h1>calculator</h1>
-    </div>
-  )
-}
-
+      
 
       console.log(React);
       ReactDOM.createRoot(rootElement).render(element);
-    </script>                                   
+    </script>
   </body>
 </html>
